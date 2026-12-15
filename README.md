@@ -1,29 +1,30 @@
 # ⚙️ Back-End Web Technology (BWT)
 
-Laboratory practicals, coursework exercises, and projects for **2501CS402 – Backend Web Technology** (B. Tech. Semester IV, Darshan University), covering server-side JavaScript, REST APIs, database integration, and modern full-stack frameworks.
+Practical exercises, coding labs, and backend projects covering JavaScript, Node.js, REST APIs, databases, and server-side web development.
 
 ---
 
 ## 🛠 Technologies Explored
 
-* **JavaScript & ES6+:** DOM manipulation, event handling, callbacks, arrow functions, destructuring, spread/rest operators, array methods (`forEach`, `map`, `filter`, `find`).
-* **Node.js & Express.js:** Core modules (`path`, `os`, `child_process`, `url`, `events`, `fs`, `http`), npm CLI, Express routing, middleware, and RESTful CRUD APIs.
-* **Databases & ORMs:** MongoDB, MySQL, PostgreSQL, TypeORM, and Prisma ORM with JWT authentication & RBAC.
-* **NestJS & Next.js:** Controllers, providers, modules, App Router, route handlers, Server Actions, and automated testing (Jest, Vitest, Playwright).
+* **JavaScript & ES6+:** Core syntax, callbacks, arrow functions, destructuring, spread/rest operators, and array methods (`forEach`, `map`, `filter`, `find`).
+* **Node.js:** NPM & `package.json`, modules, core modules (`path`, `os`, `child_process`, `url`, `util`, `fs`, `http`), web server creation, debugging, and Events.
+* **Express.js:** Routing methods, route paths, route/query parameters, route handlers, middleware, MongoDB connectivity, and RESTful CRUD APIs.
+* **NestJS:** NestJS CLI, controllers, routing, services/providers, dependency injection, PostgreSQL/MySQL with TypeORM, application configuration, and Jest testing.
+* **Next.js & ORMs:** App Router, route handlers, middleware, data fetching, Server Actions, Incremental Static Regeneration (ISR), authentication, caching, Prisma ORM, and automated testing (Vitest, Jest, Playwright, Cypress).
 
 ---
 
 ## 📁 Repository Structure
 
-* `Lab/` — University practical lab solutions (`Lab-01/` JavaScript revision, `Lab-02/` ES6 revision, and upcoming Labs 03–30).
-* `PDF/` — Official course lab manual ([`Backend LabManual(Latest).pdf`](PDF/Backend%20LabManual(Latest).pdf)).
+* `Lab/` — Practical lab exercises and solutions (`Lab-01/`, `Lab-02/`, and upcoming backend labs).
+* `PDF/` — Lab manual reference ([`Backend LabManual(Latest).pdf`](PDF/Backend%20LabManual(Latest).pdf)).
 
 ---
 
-## 📚 Lab Roadmap (Manual Labs 01–30)
+## 📚 Practice Roadmap
 
 * **Labs 01–02:** JavaScript & ES6 Revision
-* **Labs 03–07:** npm CLI & Node.js Core Modules (`path`, `os`, `child_process`, `url`, `events`, `fs`, `http`)
-* **Labs 08–12:** Express.js, MongoDB CRUD & MERN Library Management Mini Project (JWT + RBAC)
-* **Labs 13–18:** NestJS (Controllers, Routing, Providers, Resources, TypeORM + MySQL Auth, Jest Testing)
-* **Labs 19–30:** Next.js (App Router, Route Handlers, Middleware, MySQL/Postgres/MongoDB, Prisma ORM, Server Actions, Vitest/Jest/Playwright)
+* **Labs 03–07:** NPM CLI, Core Modules (`path`, `os`, `child_process`, `url`, `util`, `events`, `fs`), and Node HTTP Server
+* **Labs 08–12:** Express.js Routing & Middleware, MongoDB Collections, CRUD APIs, and Library Management Mini Project (JWT & RBAC)
+* **Labs 13–18:** NestJS Controllers, Routing, Providers, Resources, API Development, and Jest Testing
+* **Labs 19–30:** Next.js App Router, Route Handlers, Middleware, MySQL/PostgreSQL/MongoDB, Prisma ORM, Server Actions, and Automated Testing
