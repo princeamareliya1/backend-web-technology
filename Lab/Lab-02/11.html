@@ -7,7 +7,13 @@
 </head>
 <body>
     <script>
-        
+        let studentMarks = [85, 92, 78, 90, 88]
+
+        let above85 = studentMarks.filter((m) => m > 85)
+        console.log("Marks > 85:", above85)
+
+        let firstAbove85 = studentMarks.find((m) => m > 85)
+        console.log("First mark > 85:", firstAbove85)
     </script>
 </body>
 </html>

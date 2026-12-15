@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function sum(a, b){
+            return a + b
+        }
+
+        function diff(a, b){
+            return a - b
+        }
+
+        function numberOperation(a, b, callback){
+            return callback(a, b)
+        }
+
+        function sumPrint(){
+            let ans = numberOperation(20, 10, sum)
+            console.log("Sum =", ans)
+            document.write("Sum = " + ans + "<br>")
+        }
+
+        function diffPrint(){
+            let ans = numberOperation(20, 10, diff)
+            console.log("Difference =", ans)
+            document.write("Difference = " + ans)
+        }
+
+        sumPrint()
+        diffPrint()
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Perform an Event</h1>
+        <button id="btn">Click Me or Press a Key</button>
+        <p id="msg"></p>
+    </div>
+    <script>
+        let btn = document.getElementById("btn")
+        let msg = document.getElementById("msg")
+
+        btn.addEventListener("click", function(){
+            msg.innerHTML = "Mouse click event triggered!"
+        })
+
+        document.body.addEventListener("keydown", function(e){
+            msg.innerHTML = "Keyboard event triggered! Key: " + e.key
+        })
+    </script>
+</body>
+</html>

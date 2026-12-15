@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validateForm()">
+        Name: <input type="text" id="name"><br><br>
+        Mobile: <input type="text" id="mobile"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="msg"></p>
+
+    <script>
+        function validateForm(){
+            let name = document.getElementById("name").value.trim()
+            let mobile = document.getElementById("mobile").value.trim()
+            let msg = document.getElementById("msg")
+
+            let namePattern = /^[A-Za-z ]+$/
+            let mobilePattern = /^[0-9]{10}$/
+
+            if(name == "" || !namePattern.test(name)){
+                msg.innerHTML = "Enter a valid name (letters only)"
+                return false
+            }
+
+            if(mobile.length != 10 || !mobilePattern.test(mobile)){
+                msg.innerHTML = "Enter a valid 10 digit mobile number"
+                return false
+            }
+
+            msg.innerHTML = "Valid Name and Mobile Number!"
+            return false
+        }
+    </script>
+</body>
+</html>
