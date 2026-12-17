@@ -1,4 +1,4 @@
-# ⚙️ Back-End Web Technology (BWT)
+# ⚙️ Back-End Web Technology (BEWT)
 
 Practical exercises, coding labs, and backend projects covering JavaScript, Node.js, REST APIs, databases, and server-side web development.
 
